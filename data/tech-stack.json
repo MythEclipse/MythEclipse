@@ -1,18 +1,5 @@
 {
-  "updated": "2026-12-01T13:53:34+00:00",
+  "updated": "2026-12-02T19:47:57+00:00",
   "username": "MythEclipse",
-  "languages": [
-  "blade",
-  "c",
-  "html",
-  "java",
-  "javascript",
-  "jupyter notebook",
-  "kotlin",
-  "php",
-  "python",
-  "rust",
-  "shell",
-  "typescript"
-]
+  "languages": 
 }
