@@ -19,13 +19,18 @@
 
 ## Selected Work
 
-| Project | What it is |
-| --- | --- |
-| [asca](https://github.com/MythEclipse/asca) | Adaptive Sparse Cognitive Architecture — from-scratch LLM architecture research in pure Rust, zero dependencies. |
-| [GitFerrum](https://github.com/MythEclipse/GitFerrum) | Self-hosted Git forge in Rust — Inertia/React UI, JSON API, Git Smart HTTP, and SSH transport. |
-| [GMW](https://github.com/MythEclipse/GMW) | Discord guild moderation watcher — judges every message against a written policy with an LLM and shows the pipeline live. |
-| [hub](https://github.com/MythEclipse/hub) | Personal portfolio SPA + live infrastructure monitor on one Hono/oRPC + Vite/React 19 origin. |
-| [.config](https://github.com/MythEclipse/.config) | Personal Linux dotfiles — Hyprland, Waybar, Kitty, fish, and CLI tool configs. |
+> Auto-synced from [`hub/apps/web/src/lib/projects.ts`](https://github.com/MythEclipse/hub/blob/main/apps/web/src/lib/projects.ts) — see `.github/workflows/sync-projects.yml`
+
+<!-- projects:start — rewritten by .github/workflows/sync-projects.yml from MythEclipse/hub projects.ts.
+     Do not edit between these markers; the sync overwrites them. -->
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [GMW — Guild Moderation Watcher](https://github.com/asepharyana/GMW) · [Live](https://imphnen.asepharyana.my.id/messages) | LLM moderation for a Discord guild, with an audit trail | `TypeScript`, `Node.js`, `Hono`, `oRPC`, `Drizzle`, `PostgreSQL`, `Redis`, `discord.js`, `TanStack Router`, `prom-client` |
+| [scraper](https://github.com/asepharyana/scraper) · [Live](https://scraper.asepharyana.my.id/) | Rust/Axum scraping and image-proxy API | `Rust`, `Axum`, `Tokio`, `utoipa`, `OpenTelemetry`, `Redis`, `Playwright`, `Swagger UI` |
+| [TeleUploader](https://github.com/asepharyana/TeleUploader) · [Live](https://upload.asepharyana.my.id/) | File uploads to Telegram, and an S3-compatible front door | `TypeScript`, `Hono`, `oRPC`, `Drizzle`, `PostgreSQL`, `AWS SDK`, `Telegram Bot API`, `Vitest` |
+| [pr-agent-server](https://github.com/asepharyana/pr-agent-server) · [Live](https://pr-agent.asepharyana.my.id/) | GitHub App that reviews and merges its own PRs | `TypeScript`, `Node.js`, `Hono`, `oRPC`, `Drizzle`, `GitHub App`, `TanStack Router`, `Vitest` |
+| [GitFerrum](https://github.com/MythEclipse/GitFerrum) · [Live](https://git.imrnes.team/) | Self-hosted Git forge — Git over HTTP and SSH on one Rust server | `Rust`, `Laravel for Rust`, `Axum`, `Tokio`, `gix`, `russh`, `PostgreSQL`, `React`, `Inertia` |
+<!-- projects:end -->
 
 ---
 
