@@ -1,98 +1,94 @@
-# 👨‍💻 Asep Haryana
-
 <div align="center">
-
-![Anime Banner](https://raw.githubusercontent.com/MythEclipse/MythEclipse/refs/heads/main/kuroyukihime-accel-world.gif)
-
-**Passionate Developer | Tech Enthusiast | Life-long Learner**
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:0b1221&height=140&section=header&text=Asep%20Haryana%20Saputra&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Developer%20%C2%B7%20Builder%20%C2%B7%20Lifelong%20Learner&descSize=16&descAlignY=75" alt="Asep Haryana Saputra" />
 </div>
 
 <div align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=06b6d4&center=true&vCenter=true&width=600&height=60&lines=Hello!+I'm+Asep;Full+Stack+Developer;Open+Source+Enthusiast;Build.+Learn.+Share." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=06b6d4&center=true&vCenter=true&width=620&height=50&lines=Hello!+I'm+Asep;Full+Stack+Developer;Rust+%26+TypeScript;Build.+Learn.+Share." alt="Typing SVG" />
 </div>
 
 ---
 
-## 🎯 About
+## About
 
 - Build web apps, APIs, and tools with a focus on clean developer experience.
-- Enjoy open-source, automation, and learning new technologies.
+- Write Rust for fun and for systems — LLM architectures, self-hosted infra, and dev tools.
+- Enjoy open source, automation, and learning something new every week.
 - Open to collaboration on interesting projects.
 
 ---
 
-## 📚 Tech Stack
+## Selected Work
+
+| Project | What it is |
+| --- | --- |
+| [asca](https://github.com/MythEclipse/asca) | Adaptive Sparse Cognitive Architecture — from-scratch LLM architecture research in pure Rust, zero dependencies. |
+| [GitFerrum](https://github.com/MythEclipse/GitFerrum) | Self-hosted Git forge in Rust — Inertia/React UI, JSON API, Git Smart HTTP, and SSH transport. |
+| [GMW](https://github.com/MythEclipse/GMW) | Discord guild moderation watcher — judges every message against a written policy with an LLM and shows the pipeline live. |
+| [hub](https://github.com/MythEclipse/hub) | Personal portfolio SPA + live infrastructure monitor on one Hono/oRPC + Vite/React 19 origin. |
+| [.config](https://github.com/MythEclipse/.config) | Personal Linux dotfiles — Hyprland, Waybar, Kitty, fish, and CLI tool configs. |
+
+---
+
+## Tech Stack
 
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=typescript,rust,python,nix,shell,linux,git,github,vscode,docker,nextjs,react,tailwind&perline=6&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=typescript,rust,python,bash,linux,git,github,vscode,docker,react,nextjs,nodejs,tailwind&perline=7&theme=dark" alt="Tech Stack" />
 </div>
 
-> ⚡ Auto-synced daily from GitHub repos (see `data/tech-stack.json`)
+> Auto-synced daily from my GitHub repos (see `data/tech-stack.json`)
 
 <!-- data-tech-stack:start — rewritten by .github/workflows/sync-readme.yml.
      Do not edit between these markers; the sync overwrites them. -->
-**Languages in active use:** `blade`, `c`, `c#`, `html`, `java`, `javascript`, `jupyter notebook`, `kotlin`, `php`, `python`, `rust`, `shell`, `typescript`
+**Languages in active use:** `c`, `jupyter notebook`, `python`, `rust`, `shell`, `typescript`
 <!-- data-tech-stack:end -->
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MythEclipse&theme=tokyonight" alt="GitHub Stats" />
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=MythEclipse&theme=tokyonight&hide_border=true&border_radius=8" alt="Commit Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MythEclipse&theme=tokyonight" alt="Profile Summary" />
 </div>
 
 <div align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MythEclipse&theme=tokyonight" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=MythEclipse&theme=tokyonight&hide_border=true&background=1a1b26&ring=06b6d4&fire=06b6d4&currStreakLabel=06b6d4" alt="Commit Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MythEclipse&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=06b6d4" alt="Top Languages" />
 </div>
 
-## 🎯 Tech Focus
-
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,docker,react,nextjs,nodejs,tailwind&perline=6" alt="Tech Focus" />
-</div>
-
----
-
-## 🐍 Snake Pattern
-
-<div align="center">
-    <img src="https://raw.githubusercontent.com/MythEclipse/MythEclipse/output/snake.svg" alt="Snake animation" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MythEclipse&theme=tokyonight&utcOffset=7" alt="Productive Time" />
 </div>
 
 ---
 
-## 📈 Profile Activity
+## Contribution Graph
 
 <div align="center">
-    <img src="https://ghchart.rshah.org/0b1221/MythEclipse" alt="GitHub Contribution Graph" />
+  <img src="https://ghchart.rshah.org/06b6d4/MythEclipse" alt="GitHub Contribution Graph" />
 </div>
 
 ---
 
-## 🤝 Connect
+## Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/MythEclipse/MythEclipse/output/snake.svg" alt="Snake animation" />
+</div>
+
+---
+
+## Connect
 
 <p align="center">
-    <a href="https://linkedin.com/in/asep-haryana-2014a5294/">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://twitter.com/asepharyana71">
-        <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-    </a>
-    <a href="mailto:asepharyana71@gmail.com">
-        <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://github.com/MythEclipse">
-        <img src="https://img.shields.io/badge/GitHub-A3B8AA?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
+  <a href="https://asepharyana.my.id"><img src="https://img.shields.io/badge/Website-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://linkedin.com/in/asep-haryana-2014a5294/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/asepharyana71"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:asepharyana71@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/MythEclipse"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
 
-## 📄 Just For Fun
-
 <div align="center">
-    <img src="https://capsule-render.vercel.app/api?section=footer&type=waving&text=Thank%20you%20for%20visiting!&fontColor=06b6d4&height=70" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?section=footer&type=waving&color=0:06b6d4,100:0b1221&text=Thanks%20for%20stopping%20by&fontColor=ffffff&height=90" alt="Footer" />
 </div>
