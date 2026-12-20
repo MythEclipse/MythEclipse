@@ -1,0 +1,36 @@
+name: Sync Projects
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+# This job commits README.md back to its own repo, so it needs a writable
+# `contents` scope (the repo's default token scope is read-only).
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Sync Selected Work from hub projects.ts
+        run: |
+          # Node >= 22.6 can import TypeScript with type stripping; fall back to
+          # tsx on an older runner Node.
+          node --experimental-strip-types scripts/sync-projects.mjs \
+            || npx --yes tsx scripts/sync-projects.mjs
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "Selected Work already in sync; nothing to commit"
+          else
+            git commit -m "chore: sync Selected Work from hub projects.ts"
+            git push
+          fi
