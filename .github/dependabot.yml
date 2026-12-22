@@ -4,11 +4,13 @@
 # The `groups` block is what keeps a burst of transitive bumps from turning into
 # a burst of PRs, which is what this sync exists to keep quiet.
 #
-# EVERY LANE IS OPTIONAL AT RUNTIME. Dependabot does not error on a lane whose
-# directory holds no manifest — it simply finds nothing to update. That is why one
-# template can serve an npm workspace, a Laravel app and a Rust service alike,
-# and why the ecosystems this fleet actually holds are listed here rather than
-# being detected per repo. A lane that is added later starts working on its own.
+# EVERY LANE NEEDS ITS MANIFEST. A lane whose directory holds no manifest is NOT
+# a silent no-op: Dependabot records `dependency_file_not_found` for it and the
+# whole scheduled "Dependabot Updates" run fails (observed on 2026-12-22, every
+# repo carrying a lane its tree did not have). The sync therefore renders this
+# template per repo from the repo's root listing and drops every lane whose
+# manifest is absent — `filter_dependabot_template` in ops/sync_hooks.rs. A lane
+# that becomes applicable later is added by the next sync on its own.
 #
 # WHY THE NON-npm LANES EXIST AT ALL. This template used to declare only `npm` at
 # `/`. Repos whose vulnerable manifest is `composer.lock`, `Cargo.lock` or
@@ -22,96 +24,6 @@
 # a lane that is only ever used for version bumps should not drown the queue.
 version: 2
 updates:
-  - package-ecosystem: "npm"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-      day: "monday"
-      time: "06:00"
-      timezone: "Asia/Jakarta"
-    labels: ["dependencies"]
-    # Security updates ignore this limit, so a CVE is never queued behind a
-    # backlog of routine bumps.
-    open-pull-requests-limit: 5
-    groups:
-      production:
-        dependency-type: "production"
-      development:
-        dependency-type: "development"
-
-  # A pnpm/yarn workspace keeps its lockfile at the root, which the npm lane
-  # above already covers. The nested directories below are the ones that hold
-  # their OWN manifest and would otherwise be invisible.
-  - package-ecosystem: "npm"
-    directory: "/apps/tauri"
-    schedule:
-      interval: "weekly"
-      day: "monday"
-      time: "06:00"
-      timezone: "Asia/Jakarta"
-    labels: ["dependencies"]
-    open-pull-requests-limit: 3
-    groups:
-      production:
-        dependency-type: "production"
-      development:
-        dependency-type: "development"
-
-  # Laravel / Symfony apps. The advisory for `phpunit/phpunit` on
-  # AETHRA-Organizer-Website sat open because no lane declared composer.
-  - package-ecosystem: "composer"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-      day: "monday"
-      time: "06:00"
-      timezone: "Asia/Jakarta"
-    labels: ["dependencies"]
-    open-pull-requests-limit: 3
-    groups:
-      production:
-        dependency-type: "production"
-      development:
-        dependency-type: "development"
-
-  # Rust services. `zip` and `glib` advisories on scraper and zeavis-edu were
-  # open for the same reason as the composer one.
-  - package-ecosystem: "cargo"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-      day: "monday"
-      time: "06:00"
-      timezone: "Asia/Jakarta"
-    labels: ["dependencies"]
-    open-pull-requests-limit: 3
-    groups:
-      production:
-        dependency-type: "production"
-      development:
-        dependency-type: "development"
-
-  # Maven. ProjectBP1Teori's mysql-connector alert had no lane either.
-  - package-ecosystem: "maven"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-      day: "monday"
-      time: "06:00"
-      timezone: "Asia/Jakarta"
-    labels: ["dependencies"]
-    open-pull-requests-limit: 3
-
-  # Python. zeavis-edu carries Machine_Learning/requirements.txt.
-  - package-ecosystem: "pip"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-      day: "monday"
-      time: "06:00"
-      timezone: "Asia/Jakarta"
-    labels: ["dependencies"]
-    open-pull-requests-limit: 3
 
   - package-ecosystem: "github-actions"
     directory: "/"
