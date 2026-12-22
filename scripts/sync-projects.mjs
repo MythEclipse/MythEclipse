@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Regenerates the "Selected Work" block in README.md from the hub project
 // catalogue:
-//   https://raw.githubusercontent.com/MythEclipse/hub/refs/heads/main/apps/web/src/lib/projects.ts
+//   https://raw.githubusercontent.com/MythEclipse/hub/refs/heads/main/resources/js/lib/projects.ts
 //
 // The catalogue is TypeScript. We fetch it, drop its type-only imports, import
 // the module with Node's type stripping (or tsx as a fallback in the workflow),
@@ -13,7 +13,7 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 
 const SOURCE =
-  "https://raw.githubusercontent.com/MythEclipse/hub/refs/heads/main/apps/web/src/lib/projects.ts";
+  "https://raw.githubusercontent.com/MythEclipse/hub/refs/heads/main/resources/js/lib/projects.ts";
 const README = "README.md";
 
 const res = await fetch(SOURCE);
