@@ -1,0 +1,57 @@
+# Managed by pr-agent-server's nightly ops sync — edit the TEMPLATE, not this file.
+#
+# WHY THIS EXISTS. The Dependabot lane only ever reacts to advisories published
+# against DEPENDENCIES. Nothing in this fleet scanned first-party code, so a
+# tainted-sink bug in the app itself had no path to a report at all. CodeQL is the
+# GitHub-native answer, and like the Dependabot config it belongs in a template so
+# every repo gets the same one and a drift is a sync rather than a review.
+#
+# The language list is substituted per repo from what the repo actually contains
+# (javascript-typescript, rust, python, go), plus `actions` for the workflow
+# files. Every entry uses `build-mode: none`, so no language needs a compile
+# step and the matrix has the same shape for interpreted and compiled languages.
+# Do NOT write the placeholder token in this comment: `String.replace` replaces the
+# FIRST occurrence, and a mention up here made it substitute the comment and leave
+# the matrix with a literal placeholder — a workflow that does not parse, in 20
+# repos, while the sync reported success.
+name: "CodeQL"
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  schedule:
+    # Weekly, off the top of the hour: the fleet's own CI runs on pushes, and a
+    # scheduled scan is the backstop for repos nobody pushed to this month.
+    - cron: "37 3 * * 1"
+
+permissions:
+  contents: read
+  security-events: write
+  actions: read
+
+concurrency:
+  group: codeql-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  analyze:
+    name: Analyze
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - language: actions
+            build-mode: none
+    steps:
+      - uses: actions/checkout@v7
+      - uses: github/codeql-action/init@v4
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: ${{ matrix.build-mode }}
+      - uses: github/codeql-action/analyze@v4
+        with:
+          category: "/language:${{ matrix.language }}"
