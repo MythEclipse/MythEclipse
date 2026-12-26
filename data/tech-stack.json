@@ -1,5 +1,13 @@
 {
-  "updated": "2026-12-25T04:20:38+00:00",
+  "updated": "2026-12-26T04:18:29+00:00",
   "username": "MythEclipse",
-  "languages": 
+  "languages": [
+  "c",
+  "javascript",
+  "jupyter notebook",
+  "python",
+  "rust",
+  "shell",
+  "typescript"
+]
 }
