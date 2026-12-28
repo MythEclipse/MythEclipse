@@ -3,14 +3,14 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=06b6d4&center=true&vCenter=true&width=620&height=50&lines=Hello!+I'm+Asep;Full+Stack+Developer;Rust+%26+TypeScript;Build.+Learn.+Share." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=06b6d4&center=true&vCenter=true&width=620&height=50&lines=Hello!+I'm+Asep;Full+Stack+Developer;Rust+%26+Laravel+for+Rust;Build.+Learn.+Share." alt="Typing SVG" />
 </div>
 
 ---
 
 ## About
 
-- Build web apps, APIs, and tools with a focus on clean developer experience.
+- Build web apps, APIs, and self-hosted infrastructure with **Laravel for Rust** (`laravel-rust`) and Inertia + React.
 - Write Rust for fun and for systems — LLM architectures, self-hosted infra, and dev tools.
 - Enjoy open source, automation, and learning something new every week.
 - Open to collaboration on interesting projects.
@@ -19,16 +19,16 @@
 
 ## Selected Work
 
-> Auto-synced from [`hub/apps/web/src/lib/projects.ts`](https://github.com/MythEclipse/hub/blob/main/apps/web/src/lib/projects.ts) — see `.github/workflows/sync-projects.yml`
+> Auto-synced from [`hub/resources/js/lib/projects.ts`](https://github.com/MythEclipse/hub/blob/main/resources/js/lib/projects.ts) — see `.github/workflows/sync-projects.yml`
 
 <!-- projects:start — rewritten by .github/workflows/sync-projects.yml from MythEclipse/hub projects.ts.
      Do not edit between these markers; the sync overwrites them. -->
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [GMW — Guild Moderation Watcher](https://github.com/asepharyana/GMW) · [Live](https://imphnen.asepharyana.my.id/messages) | LLM moderation for a Discord guild, with an audit trail | `TypeScript`, `Node.js`, `Hono`, `oRPC`, `Drizzle`, `PostgreSQL`, `Redis`, `discord.js`, `TanStack Router`, `prom-client` |
-| [scraper](https://github.com/asepharyana/scraper) · [Live](https://scraper.asepharyana.my.id/) | Rust/Axum scraping and image-proxy API | `Rust`, `Axum`, `Tokio`, `utoipa`, `OpenTelemetry`, `Redis`, `Playwright`, `Swagger UI` |
-| [TeleUploader](https://github.com/asepharyana/TeleUploader) · [Live](https://upload.asepharyana.my.id/) | File uploads to Telegram, and an S3-compatible front door | `TypeScript`, `Hono`, `oRPC`, `Drizzle`, `PostgreSQL`, `AWS SDK`, `Telegram Bot API`, `Vitest` |
-| [pr-agent-server](https://github.com/asepharyana/pr-agent-server) · [Live](https://pr-agent.asepharyana.my.id/) | GitHub App that reviews and merges its own PRs | `TypeScript`, `Node.js`, `Hono`, `oRPC`, `Drizzle`, `GitHub App`, `TanStack Router`, `Vitest` |
+| [GMW — Guild Moderation Watcher](https://github.com/MythEclipse/GMW) · [Live](https://gmw.asepharyana.my.id) | LLM moderation for a Discord guild, with an audit trail | `Rust`, `Laravel for Rust`, `Axum`, `Tokio`, `PostgreSQL`, `Reverb`, `React`, `Inertia`, `TypeScript` |
+| [scraper](https://github.com/MythEclipse/scraper) · [Live](https://scraper.asepharyana.my.id/) | Laravel for Rust scraping and image-proxy API | `Rust`, `Laravel for Rust`, `Axum`, `Tokio`, `utoipa`, `OpenTelemetry`, `Redis`, `Playwright`, `Swagger UI` |
+| [TeleUploader](https://github.com/MythEclipse/TeleUploader) · [Live](https://upload.asepharyana.my.id/) | File uploads to Telegram, and an S3-compatible front door | `Rust`, `Laravel for Rust`, `PostgreSQL`, `Telegram Bot API`, `S3 API`, `React`, `Inertia`, `TypeScript` |
+| [pr-agent-server](https://github.com/MythEclipse/pr-agent-server) · [Live](https://pr-agent.asepharyana.my.id/) | GitHub App that reviews and merges its own PRs | `Rust`, `Laravel for Rust`, `PostgreSQL`, `GitHub App`, `Prometheus`, `React`, `Inertia`, `TypeScript` |
 | [GitFerrum](https://github.com/MythEclipse/GitFerrum) · [Live](https://git.imrnes.team/) | Self-hosted Git forge — Git over HTTP and SSH on one Rust server | `Rust`, `Laravel for Rust`, `Axum`, `Tokio`, `gix`, `russh`, `PostgreSQL`, `React`, `Inertia` |
 <!-- projects:end -->
 
